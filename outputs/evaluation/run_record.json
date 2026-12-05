@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "dataset": "TextVQA v0.5.1",
+  "validation_examples_requested": 24,
+  "validation_examples_with_images": 24,
+  "indexed_image_count": 25119,
+  "ocr_engine": "EasyOCR",
+  "vlm_model": "Qwen/Qwen2-VL-2B-Instruct",
+  "gpu_available": true,
+  "vlm_examples_requested": 8,
+  "outputs": [
+    "easyocr_regions.json",
+    "failure_review_queue.csv",
+    "ocr_regions.csv",
+    "pilot_manifest.csv",
+    "pipeline_predictions.csv",
+    "pipeline_summary.csv"
+  ]
+}
