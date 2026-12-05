@@ -82,7 +82,7 @@ Project Team
 
 * Sayan Kr Dutta
 * Amal Siby
-* Sandesh Hakkithimanal
+* Sandesh Hakkithimanahalli Premkumar
 
 Experimental Status
 
