@@ -1,1 +1,10 @@
-
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+easyocr
+transformers
+accelerate
+torch
+torchvision
